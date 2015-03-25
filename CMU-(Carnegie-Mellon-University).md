@@ -1,11 +1,12 @@
-# School of Computer Science
-## ML
-## RI
-## LTI
-## HCII
+# Carnegie Mellon University
+## School of Computer Science
+### ML
+### RI
+### LTI
+### HCII
 [Human-computer Interaction Institute](http://www.hcii.cmu.edu/)
 
-### Master in HCI
+#### Master in HCI
 [Program Overview](http://www.hcii.cmu.edu/academics/mhci)
 * 12 月 / 3 學期
 * 有不少 UI 相關課程
@@ -27,7 +28,7 @@
 * **可以延後一年入學**
 * 申請 HCII PhD 被 reject 不會自動轉 MS
 
-### PhD in HCI
+#### PhD in HCI
 [Program Overview](http://www.hcii.cmu.edu/academics/phd-hci)
 
 [申請](http://www.hcii.cmu.edu/academics/phd-hci/application)
@@ -37,4 +38,4 @@
 * Deadline: 12/3  
   Hard deadline: 12/15 w/ higher application fee)
 
-## ISR
+### ISR
