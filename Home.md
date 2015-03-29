@@ -10,3 +10,5 @@
 
 * [MIT (Massachusetts Institute of Technology)](https://github.com/tw-sparrowflying/school-survey/wiki/MIT-(Massachusetts-Institute-of-Technology))
 * [CMU (Carnegie Mellon University)](https://github.com/tw-sparrowflying/school-survey/wiki/CMU-(Carnegie-Mellon-University))
+* [IU (Indiana University)](https://github.com/tw-sparrowflying/school-survey/wiki/IU-(Indiana-University)) (TODO)
+* [The University of Utah](https://github.com/tw-sparrowflying/school-survey/wiki/The-University-of-Utah) (TODO)
