@@ -3,8 +3,7 @@
 ### ML
 ### RI
 ### LTI
-### HCII
-####[Human-computer Interaction Institute](http://www.hcii.cmu.edu/)
+### HCII #####[Human-computer Interaction Institute](http://www.hcii.cmu.edu/)
 #### Master in HCI
 [Program Overview](http://www.hcii.cmu.edu/academics/mhci)
 * 12 月 / 3 學期
