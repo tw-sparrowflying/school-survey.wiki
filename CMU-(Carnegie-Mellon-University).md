@@ -4,7 +4,8 @@
 ### RI
 ### LTI
 ### HCII
-####[Human-computer Interaction Institute](http://www.hcii.cmu.edu/)
+[Human-computer Interaction Institute](http://www.hcii.cmu.edu/)
+
 #### Master in HCI
 [Program Overview](http://www.hcii.cmu.edu/academics/mhci)
 * 12 月 / 3 學期
@@ -35,7 +36,7 @@
 * SOP 需依提供大綱撰寫
 * **Publication**
 * Deadline: 12/3  
-  Hard deadline: 12/15 w/ higher application fee)
+  (Hard deadline: 12/15 w/ higher application fee)
 
 ### ISR
 ### PL
