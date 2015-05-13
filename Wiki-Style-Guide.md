@@ -1,5 +1,14 @@
 # Wiki Style Guide
 
+## Hierarchy
+
+* 學校 (e.g. Carnegie Mellon University)
+  * 學院 (e.g. School of Computer Science)  
+    * 分組 (e.g. Language Technologies Institute)  
+        * Program (e.g. Ph.D. in Language and Information Technology)
+
+## Content
+
 這邊有幾個查資料和寫的時候可以參考的重點，也麻煩大家補充噢！
 
 ### 學校部分
