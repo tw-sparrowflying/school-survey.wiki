@@ -4,7 +4,7 @@
 List of Masters Programs by departments: https://www.scs.cmu.edu/masters-programs
 
 ### CS
-[Computer Science](http://www.csd.cs.cmu.edu/)
+[Computer Science Department](http://www.csd.cs.cmu.edu/)
 
 #### Master Program
 [Program Overview](http://www.csd.cs.cmu.edu/academics/masters/overview)
