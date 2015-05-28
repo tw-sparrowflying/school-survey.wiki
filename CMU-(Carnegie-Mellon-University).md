@@ -1,5 +1,22 @@
 # Carnegie Mellon University
 ## School of Computer Science
+
+List of Masters Programs by departments: https://www.scs.cmu.edu/masters-programs
+
+### CS
+[Computer Science](http://www.csd.cs.cmu.edu/)
+
+#### Master Program
+[Program Overview](http://www.csd.cs.cmu.edu/academics/masters/overview)
+
+[申請](http://www.csd.cs.cmu.edu/academics/masters/admissions)
+
+
+#### PhD Program
+[Program Overview](http://www.csd.cs.cmu.edu/academics/doctoral/overview)
+
+[申請](http://www.csd.cs.cmu.edu/academics/doctoral/admissions-overview)
+
 ### ML
 ### RI
 ### LTI
