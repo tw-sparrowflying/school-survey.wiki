@@ -35,7 +35,7 @@ List of Masters Programs by departments: https://www.scs.cmu.edu/masters-program
 * 3 封推薦信
 * GRE  
   *Institutional Code 2074, Departmental Code 0402*
-* TOEFL **25**/each or IELTS **8**/each, **8.5**/overall  
+* TOEFL **25**/each or IELTS **8**/each, **8.5**/overall (今天看網頁的時候似乎移除了？ 8/7 updated)
   *Institutional Code 4256, Departmental Code 78*
 * Application Fee
 * Deadline: 1/31
